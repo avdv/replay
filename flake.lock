@@ -3,11 +3,11 @@
     "bazel-central-registry": {
       "flake": false,
       "locked": {
-        "lastModified": 1795318747,
-        "narHash": "sha256-ceIFIMxSltK+/3Hy1okpcXbUFpWe00DMTsHpCBdsZj8=",
+        "lastModified": 1796507404,
+        "narHash": "sha256-GJal3xMJY+gKZFg36Vy3ZQa1U9dJzasDFaFirEX20j0=",
         "owner": "bazelbuild",
         "repo": "bazel-central-registry",
-        "rev": "2c903f8cea2535bff691f20b0d01dcfc5cd98e10",
+        "rev": "52cb8ee22444c1c4d00d7d328c946a3e2c4157b5",
         "type": "github"
       },
       "original": {
@@ -74,11 +74,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793686154,
-        "narHash": "sha256-Zb/0L3soxrkfcrywpfp0J++0WFLB3tzh0Xtx9up+VNc=",
+        "lastModified": 1795742716,
+        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "204b6977e00caac19e2313015a598543ca7be150",
+        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
         "type": "github"
       },
       "original": {
