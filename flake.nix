@@ -177,7 +177,7 @@
               # make all directories writable
               find $bazelOut/external/ -type d -exec chmod --changes +w '{}' ';'
             '';
-            sha256 = "sha256-jtlkqwI9BKcrR5WEyvseZgtRiwmmVAJK2MkCKwgUon8=";
+            sha256 = "sha256-0D95HYYEz2jtz9hB+o2o0xalbEPu+tLVdHSrAj696Ns=";
           };
 
           buildAttrs = {
