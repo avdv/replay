@@ -3,11 +3,11 @@
     "bazel-central-registry": {
       "flake": false,
       "locked": {
-        "lastModified": 1796906656,
-        "narHash": "sha256-A1Zc/B8rUMkFPP7xlzImlLyC4Xfx2v61rYiXqs/YvoM=",
+        "lastModified": 1797033731,
+        "narHash": "sha256-vvk4V94q3wK9AfmxJmEmxKQZ5Q4ePVt6I9I3bDNb3I8=",
         "owner": "bazelbuild",
         "repo": "bazel-central-registry",
-        "rev": "a4bad3d89ec6afb76b8c190242cbe2dafccf4f75",
+        "rev": "91b3e0093f781f9c0024f3be5f4b132fb1f40402",
         "type": "github"
       },
       "original": {
